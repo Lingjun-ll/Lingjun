@@ -1,0 +1,6 @@
+{
+  "name": "Email Marketing Campaign Generator",
+  "description": "Generate professional email marketing campaigns complete with subject lines, body copy, visual modules, and target audience insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
